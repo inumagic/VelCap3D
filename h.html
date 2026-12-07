@@ -1,0 +1,240 @@
+﻿<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="">
+  <title></title>
+  <style>
+    :root { color-scheme: light; --ink:#263238; --muted:#65747a; --green:#438b78; --pale:#f2f8f5; --line:#e1ebe6; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif; line-height:1.75; }
+    a { color:inherit; }
+    .wrap { width:min(1120px,92%); margin:auto; }
+    header { position:sticky; top:0; z-index:5; background:#ffffffed; border-bottom:1px solid var(--line); backdrop-filter:blur(10px); }
+    nav { min-height:72px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .brand { text-decoration:none; font-size:1.15rem; font-weight:800; letter-spacing:.04em; }
+    .brand span { color:var(--green); }
+    .links { display:flex; flex-wrap:wrap; gap:24px; }
+    .links a { text-decoration:none; color:var(--muted); font-size:.95rem; }
+    .links a:hover { color:var(--green); }
+    .hero { background:linear-gradient(120deg,#f3faf6,#e7f2ed); padding:92px 0 84px; }
+    .hero-inner { max-width:760px; }
+    .eyebrow { color:var(--green); font-weight:700; letter-spacing:.15em; text-transform:uppercase; }
+    h1 { font-size:clamp(1.8rem,6vw,4.2rem); line-height:1.2; margin:3px 0 6px; }
+    .hero p { color:var(--muted); font-size:1.6rem; max-width:980px; }
+    .button { display:inline-block; margin-top:18px; padding:11px 23px; border-radius:999px; color:white; background:var(--green); text-decoration:none; font-weight:700; }
+    section { padding:72px 0; }
+    section.alt { background:var(--pale); }
+    .section-head { max-width:720px; margin:0 auto 34px; text-align:center; font-size:1.3rem; }
+    h2 { font-size:clamp(1.7rem,4vw,2.35rem); line-height:1.3; margin:0 0 12px; }
+    .section-head p,.muted { color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+    .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:25px; box-shadow:0 8px 24px #243b3210; }
+    .card h3 { margin:0 0 10px; font-size:1.5rem; }
+    .card p { margin:0; color:var(--muted); font-size:1.3rem; }
+    .videos { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .video { overflow:hidden; padding:0; }
+    .video img { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; background:#e9efec; }
+    .video-copy { padding:17px 18px 20px; }
+    .video-copy h3 { font-size:1.05rem; margin:0 0 5px; }
+    .video-copy p { color:var(--muted); font-size:.92rem; margin:0; }
+    .video-copy a { text-decoration:none; }
+    .video-copy a:hover { color:var(--green); }
+    .articles { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+    .article-link { display:block; margin-top:15px; color:var(--green); font-weight:700; text-decoration:none; }
+    .contact { text-align:center; }
+    .contact-box { max-width:760px; margin:auto; padding:34px; background:#fff; border:1px solid var(--line); border-radius:18px; }
+    .contact-box p { margin:8px 0; }
+    footer { padding:25px 0; background:#243a34; color:#e8f1ec; font-size:.92rem; }
+    footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    @media(max-width:800px) { .grid,.videos,.articles { grid-template-columns:repeat(2,minmax(0,1fr)); } nav { align-items:flex-start; flex-direction:column; padding:16px 0; gap:8px; } .links { gap:14px; } }
+    @media(max-width:560px) { .grid,.videos,.articles { grid-template-columns:1fr; } .hero { padding:66px 0; } section { padding:54px 0; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="主要導覽">
+      <a class="brand" href="#home"> <span></span></a>
+      <div class="links">
+        <a href="#about"></a><a href="#videos">教學影片</a><a href="#articles">知識分享</a><a href="https://line.me/ti/p/@022zsrwj">聯絡我們</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-inner">
+        <div class="eyebrow">頭皮理療／頭髮養護館業者</div>
+        <h1>【頭皮理療／頭髮養護館】專屬教育訓練與如何說明／推廣</h1>
+        <p>頭皮理療與養髮館擁有全市場「最精準的潛在客群」——來做頭皮養護的客人，就是最在意髮量、且未來極高機率會面對髮量持續稀疏的族群。這套系統絕對不會搶走你們原本的養髮客人，反而能讓你們把「現在的養護客」直接鎖成「一輩子的全球終身客戶」！</p>
+        <div>
+        <p>點擊回到經銷商</p>
+        <a class="button" href="https://line.me/ti/p/@022zsrwj" style="font-size: 1.3rem;">官LINE繼續發問</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="toc">
+      <div class="wrap">
+        <div class="section-head" style="text-align: left;">
+        <div class="eyebrow">目錄</div>
+        <a href="#about"><h3>一、 給養髮館老闆與理療師的核心思維（為什麼一定要現在就幫客人綁定？）</h3></a>
+        <a href="#about2"><h3>二、 館內自然破冰話術（頭皮檢測／理療按摩時切入）</h3></a>
+        <a href="#about3"><h3>三、 理療師必背 4 大核心賣點（30 秒講完重點）</h3></a>
+        <a href="#about4"><h3>四、 結帳前「三步綁定＋500 元鎖客」SOP（牢牢鎖住全球終身分潤）</h3></a>
+        <a href="#about5"><h3>五、 熟客回館追進＆館內同仁分潤互助制度（防反感、防搶單）</h3></a>
+      </div>
+      </div>
+      <hr>
+    </section>
+
+    <section id="about" >
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">教育訓練</div>
+        <h2>一、 給養髮館老闆與理療師的核心思維（為什麼一定要現在就幫客人綁定？）</h2>
+      </div>
+        <div class="grid">
+          <article class="card">
+            <h3>頭皮養護與功能髮帽「相輔相成，絕不衝突」：</h3>
+            <p>頭皮理療能有效減緩落髮速度、改善頭皮環境與放鬆身心，就算客人戴了 3D 真能髮功能髮帽，也依然需要定期回來做頭皮養護，原生頭皮才會健康。</p>
+          </article>
+          <article class="card">
+            <h3>醫學界的共識：老化人人皆同、無一倖免：</h3>
+            <p>在醫學上大家都心知肚明，頭皮養護能延緩掉髮，但要讓毛囊長出完整新髮、老了完全不掉髮是不可能的事（連植髮也無法阻止原生髮繼續老化掉落）。因此我們的跨科醫療團隊才會直接切入這個痛點，研發出這頂無膠無夾、不拉扯毛囊的功能髮帽。</p>
+          </article>
+          <article class="card">
+            <h3>可客製化「漸進式從稀少變濃密」：</h3>
+            <p>很多養髮客人怕突然頭髮變多會被同事親友發現，我們的 3D 客製化技術可以做到「頭髮從稀少慢慢變濃密」的漸進式髮量設計，讓旁人只覺得他最近養髮很有成效、氣色變好，完全看不出破綻！</p>
+          </article>
+          <article class="card">
+            <h3>現在先掃描綁定＝鎖住他未來一輩子的第 1、第 2、第 3 頂：</h3>
+            <p>趁客人現在還在做養護時，先幫他完成官方 LINE 綁定（甚至先做 1～2 分鐘 3D 掃描建檔）。未來無論是半年後、三年後他走到圓頂禿需要訂製，或是他以後旅居世界各地再訂購第 2 頂、第 3 頂，只要在 LINE 提醒一下，系統永遠認得他是你們館的終身客戶！</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about2" style="background:#e1ebe6;">
+      <div class="wrap">
+        <div class="section-head">
+          <h2> 三、 結帳前「三步綁定＋500 元鎖客」SOP</h2>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>1. 針對正在做「頭皮養護／減緩落髮」的客人（漸進式變濃密＋未來預備）：</h3>
+            <p>「大哥／姐，我們幫你做頭皮理療能幫你把現有的毛囊顧好、減緩掉髮速度，這一定要持續做；不過在醫學上，隨著年紀老化，頭髮慢慢變細少是每個人都會遇到的自然過程。我們館現在已經正式加盟成為總部授權經銷商，引進了跨科醫療團隊研發的『VelCap 3D 真能髮功能髮帽』——它沒有黏膠也沒有夾子，完全不會悶住或拉扯我們正在養護的毛囊！最厲害的是它還能客製化『從稀少慢慢變濃密』的漸進式髮量，100% 真人頭髮純手工鉤織，近距離看都看不出來。我先幫你把我們館的專屬連結跟優惠碼存進你的官方 LINE，就算現在還沒急著用，先把優惠跟會員資格綁起來，以後哪天需要、或想先玩免費 AI 換髮型都非常方便！」</p>
+          </article>
+          <article class="card">
+            <h3> 2. 針對「常染白髮」或「女性貴賓替先生／爸爸詢問」（健康與門面切角）：</h3>
+            <p>「姐，來做頭皮理療的貴賓都很注重健康。此外，很多人為了白髮不斷地燙染，其實傷肝、傷腎，更有致癌的風險，這也是醫學界的共識了；而且如果頭髮已經變稀疏，頭皮根本也沒有本錢再進行燙染。所以總部的醫療團隊才會研發這頂功能髮帽！因為我們採異業結盟方式，由醫師團隊聯盟直接回饋給消費者，價格比傳統店面式販售低 20% 到 35%，而且以後拿到成品，也能直接回來我們館裡做專業的髮帽清潔與保養！」</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+     <section id="about3">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>三、 理療師必背 4 大核心賣點（30 秒講完重點）</h2>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>100% 真人頭髮純手工鉤織，近距離零破綻：精選全真人原生髮絲一根根純手工鉤織，髮流自然，就算近距離面對面聊天也完全看不出來（支援漸進式髮量客製、自然黑、30%～80% 花白、全白及燙染造型）。</h3>
+          </article>
+          <article class="card">
+            <h3>牙科生物力學專家主導・1 秒穿戴、5 秒定位：集結牙科生物力學、整合醫學博士、整形外科、皮膚科、心理醫師跨科共研，技術升級只需 1～2 分鐘完成紅外線 3D 掃描，運用生物力學物理貼合頭型，1 秒戴上、5 秒定位，狂風吹襲或運動都完全不怕掉。</h3>
+          </article>
+           <article class="card">
+            <h3>無膠無夾・守護毛囊＋進階止汗清爽方案：完全捨棄化學黏膠與金屬夾子，零拉扯不傷毛囊，並結合皮膚科級透氣網底與進階止汗轉介方案（文獻證實無副作用）。</h3>
+          </article>
+           <article class="card">
+            <h3> 極致隱私・「幾乎零接觸」遮臉掃描：可指定在自宅或隱密空間進行 3D 掃描，過程中有專用裝置完整遮蓋臉部，工程師連長相都看不到，只需 1 分鐘指導伴侶或親友協助定位即離場，連總部團隊都不知道訂製者是誰。</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about4" style="background:#e1ebe6;">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>四、 結帳前「三步綁定＋500 元鎖客」SOP（牢牢鎖住全球終身分潤）</h2>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>第一步：加「消費者官方 LINE」並存好本館專屬連結</h3>
+            <p>動作：協助客人掃碼加入「VelCap 消費者 LINE 官方帳號」，再掃描本館專屬 QR Code，將「本館專屬追蹤連結」與「專屬優惠碼」直接輸入傳進客人的 LINE 對話框裡。</p>
+            <p>話術：「哥／姐，我先幫你加入總部的消費者官方 LINE，並把我們館的專屬連結跟優惠碼直接存在聊天室裡（如果要傳給先生或爸媽看，直接轉傳連結就好）。這樣系統會終身認得你是我們館的貴賓，未來無論過了幾年、或者你到世界各地再訂購第 2 頂、第 3 頂，權益都永遠跟我們館連動（後續清潔保養也都能直接找我們），優惠碼也直接躺在裡面不會找不到！」</p>
+          </article>
+          <article class="card">
+            <h3>第二步：引導免費 AI 換髮體驗＋選擇 500 元訂金鎖客方案</h3>
+            <p>話術：「點開 LINE 裡這條連結，系統會免費送一次『AI 線上換髮型』體驗，馬上就能預覽變年輕後的樣子（想看漸進式髮量或花白實品照，在 LINE 問客服也會直接發照片給你看）。接著我先幫你把折扣優惠碼存進 LINE 裡，有兩種方案：</p>
+            <p>一般優惠碼（折 500 元）：直接將 500 元優惠碼存進 LINE 裡留存，隨時想訂都能在原本比傳統店面式販售低 20%～35% 的價格上再折 500 元。</p>
+            <p>限時加碼優惠碼（折 1,000 元）：如果想拿最高 1,000 元折扣，現在只要先在櫃檯付 500 元預約訂金，我立刻幫你開通 1,000 元大額優惠碼存進 LINE 裡！</p>
+            <p>2 天內完成下單：這 500 元訂金全額退還（下次來做頭皮養護隨時領回；若不方便跑一趟，總部也能直接折換成等值的『智慧髮專用清潔保養用品』免費寄送到府）。</p>
+            <p>超過 2 天才完成：超過兩天優惠期後，這 500 元訂金雖然不退還，但依然可以全額轉為使用 500 元優惠方案（直接折抵訂單 500 元），完全不會浪費！」</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about5">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>五、 熟客回館追進＆館內同仁分潤互助制度</h2>
+          <h3>（防反感、防搶單）</h3>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>熟客二次回館「不惹人厭」切入法：</h3>
+            <p>換不同理療師服務時，先禮貌確認：「哥／姐，不曉得上次其他同仁服務時，有沒有提過我們館已經加盟成為『VelCap 3D 真能髮』的授權經銷商？」</p>
+            <p>若客人已加過 LINE，不再重複背稿推銷，改用三種輕鬆話題切入：① 上新通知（總部這個月又出了新款造型與漸進式濃密款，回去可以叫客服傳實品照看）、② 限時檔期提醒（最近總部剛好有季節優惠加碼，別讓家人再去頻繁燙染傷肝腎）、③ 專用潔髮保養品（介紹醫療團隊研發的 pH 5.5 弱酸性潔髮泡泡，居家護頭皮與未來保養髮帽都適用）。</p>
+          </article>
+          <article class="card">
+            <h3>館內同仁「首單 50/50 感恩對分」互助公約：</h3>
+            <p>總部系統一律以客人最終下單時輸入的專屬連結／優惠碼（臨門一腳的 B 同仁）作為終身繫結依據。</p>
+            <p>若客人手機 LINE 對話框中留有最初 A 同仁首次介紹傳送連結的紀錄，建議由成交的 B 同仁將首單個人分潤獎金「50% / 50% 對分」答謝 A 同仁，第二筆起之終身回購分潤則全數歸屬負責後續維護的 B 同仁，讓全館夥伴放心接力、互助共贏！</p>
+          </article>
+          </div>
+        </div>
+    </section>
+
+    <section id="about6" style="background:#e1ebe6;">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>六、 館內常見 QA 應對</h2>
+          <h3>（客人最常問的 4 題）</h3>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>Q1：我現在正在做頭皮養護課程，戴這個會不會影響毛囊、或者需要把頭髮剃掉？</h3>
+            <p>A：「完全不會，而且一根原生頭髮都不用剃！它沒有化學膠水、也沒有金屬夾子拉扯，網底極度輕薄透氣，還能搭配皮膚科級『進階止汗轉介方案』。戴著它能先解決外貌焦慮、讓心情放鬆，頭皮微循環反而更好，而且就算戴了功能髮帽，定期回來做頭皮養護也一樣重要，兩者完全相輔相成！」</p>
+          </article>
+          <article class="card">
+            <h3>Q2：我怕突然頭髮變太多被同事發現，可以慢慢變濃密嗎？</h3>
+            <p>A：「完全可以！這就是我們 3D 客製化最厲害的地方，我們可以依照你的需求做出『從稀少慢慢變濃密』的漸進式髮量設計，就像你做頭皮理療慢慢長出豐盈感一樣自然，旁人完全看不出破綻！」</p>
+          </article>
+          <article class="card">
+            <h3>Q3：愛面子的男生不想來館裡被別人看到怎麼辦？</h3>
+            <p>A：「完全不用來館裡露面！3D 掃描可以直接約在你們家裡進行，掃描時有專用裝置會把臉部完全遮住，工程師連長相都看不到；只需要伴侶或家人在旁邊花 1 分鐘聽工程師指導協助定位，掃完工程師立刻離開，連總部團隊都不知道訂製者是誰！」</p>
+          </article>
+          <article class="card">
+            <h3> Q4：沒有現場試戴，做出來真的會合頭型嗎？寄到後或以後出國旅居，怎麼修剪與售後服務？</h3>
+            <p>A：「由牙科生物力學專家用紅外線 3D 掃描 1:1 精準建檔頭型弧度，再用 100% 全真人頭髮純手工鉤織，1 秒穿戴、5 秒定位，風再大都不會掉。出貨前總部會先預剪完成 80%～90%，寄到後只要找平時習慣的理髮師即可；無論你到世界各地旅居，只要在線上再續訂就可以了，當地你一定會有熟悉的理髮師或幫你剪頭髮的設計師，總部都會與他聯繫進行免費的線上教學，一定可以為您量身修剪出符合你臉型跟風格的頭髮！你有任何問題在世界各地都可以跟我們聯繫，團隊的官方 LINE 也完全可以讓您詢問任何的問題，絕對不會變成『假髮孤兒』！</p>
+          </article>
+          </div>
+        </div>
+    </section>
+
+
+    <section class="alt contact" id="contact">
+      <div class="wrap"><div class="section-head"><div class="eyebrow">Contact</div><h2>聯絡我們</h2><p></p></div>
+        
+      <a class="button" href="https://line.me/ti/p/@022zsrwj" target="_blank" rel="noopener">回到經銷商官方LINE</a>
+
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span></span><a href="" target="_blank" rel="noopener"></a></div></footer>
+</body>
+</html>

@@ -8,11 +8,13 @@
   <style>
     :root {
       color-scheme: light;
-      --ink: #263832;
-      --muted: #64746d;
-      --green: #438b78;
-      --pale: #f2f8f5;
-      --line: #e1ebe6;
+      --ink: #1d2b3d;
+      --muted: #66758a;
+      --blue: #17365d;
+      --gold: #8a702f;
+      --gold-bright: #c4ab6b;
+      --pale: #fcf9f1;
+      --line: #eee7d5;
     }
     * { box-sizing: border-box; }
     body {
@@ -25,13 +27,13 @@
     a { color: inherit; }
     .wrap { width: min(1080px, 90%); margin: 0 auto; }
     .topbar { padding: 20px 0; border-bottom: 1px solid var(--line); }
-    .brand { color: var(--green); font-size: 1.2rem; font-weight: 800; letter-spacing: .08em; }
+    .brand { color: var(--blue); font-size: 1.2rem; font-weight: 800; letter-spacing: .08em; }
     .hero {
       padding: 76px 0 56px;
-      background: linear-gradient(135deg, #f3faf6, #e7f2ed);
+      background: linear-gradient(120deg, #e7eef8 0%, #f0f2f4 58%, #f6edd9 100%);
       text-align: center;
     }
-    .eyebrow { color: var(--green); font-size: .9rem; font-weight: 700; letter-spacing: .18em; }
+    .eyebrow { color: var(--gold); font-size: .9rem; font-weight: 700; letter-spacing: .18em; }
     h1 { margin: 10px 0 14px; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.25; }
     .hero p { max-width: 650px; margin: 0 auto; color: var(--muted); font-size: 1.08rem; }
     main { padding: 54px 0 76px; }
@@ -50,16 +52,18 @@
       text-decoration: none;
       transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
     }
+    .industry-card:nth-child(odd) { background: linear-gradient(115deg, #dce7f3 0%, #eef1f4 56%, #f6edd9 100%); }
+    .industry-card:nth-child(even) { background: linear-gradient(115deg, #f6edd9 0%, #f0f0ef 48%, #dce7f3 100%); }
     .industry-card:hover, .industry-card:focus-visible {
       transform: translateY(-3px);
-      border-color: var(--green);
-      box-shadow: 0 10px 26px #243b3212;
+      border-color: var(--gold-bright);
+      box-shadow: 0 10px 26px #17365d12;
       outline: none;
     }
     .industry-card h3 { margin: 0 0 8px; font-size: 1.2rem; }
     .industry-card p { margin: 0; color: var(--muted); }
-    .card-link { margin-top: 16px; color: var(--green); font-weight: 700; }
-    footer { padding: 22px 0; background: #243a34; color: #e8f1ec; text-align: center; font-size: .9rem; }
+    .card-link { margin-top: 16px; color: var(--gold); font-weight: 700; }
+    footer { padding: 22px 0; border-top: 4px solid var(--gold-bright); background: #17365d; color: #e8edf5; text-align: center; font-size: .9rem; }
     @media (max-width: 760px) {
       .hero { padding: 56px 0 42px; }
       .industry-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -70,10 +74,11 @@
       main { padding: 40px 0 54px; }
     }
   </style>
+  <link rel="stylesheet" href="assets/css/custom.css">
 </head>
 <body>
   <header class="topbar">
-    <div class="wrap"><a class="brand" href="c.html" aria-label="VelCap 行業合作指南首頁">VelCap</a></div>
+    <div class="wrap"><a class="brand" href="index.html" aria-label="VelCap 行業合作指南首頁">VelCap</a></div>
   </header>
   <section class="hero">
     <div class="wrap">

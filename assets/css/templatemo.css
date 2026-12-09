@@ -40,7 +40,7 @@ p, a {font-weight: 400;}
   width: 150px;
   display:block;
   position: absolute;
-  border-bottom:  5px solid #6266ea;
+  border-bottom:  5px solid #c4ab6b;
   padding-top: .5em;
 }
 .typo-space-line-center::after {
@@ -62,7 +62,7 @@ p, a {font-weight: 400;}
 }
 #index_banner .carousel-control-prev i,
 #index_banner .carousel-control-next i {
-  color: #6266ea !important;
+  color: #c4ab6b !important;
   text-decoration: none;
   font-size: 4em;
 }
@@ -71,7 +71,7 @@ p, a {font-weight: 400;}
 }
 #index_banner .carousel-indicators li,
 #index_banner .carousel-indicators.active {
-  background-color: #6266ea !important;
+  background-color: #c4ab6b !important;
 }
 .service-wrapper .service-footer {
   max-width: 720px;
@@ -101,7 +101,7 @@ p, a {font-weight: 400;}
 }
 .recent-work .recent-work-vertical {
 	background: rgb(255,255,255);
-  background: linear-gradient(0deg, rgba(255,255,255,1) 0%, rgba(255,255,255,0) 33.333%, rgba(97,84,199,1) 66.666%, rgba(255,255,255,0) 99.999%);
+  background: linear-gradient(0deg, rgba(255,255,255,1) 0%, rgba(255,255,255,0) 33.333%, rgba(23,54,93,.96) 58%, rgba(138,112,47,.9) 86%, rgba(255,255,255,0) 99.999%);
   background-size: 300% 300%;
   background-position: 0% 100%;
   transition: .5s;
@@ -135,19 +135,19 @@ p, a {font-weight: 400;}
   width: 8rem;
 }
 .partner-wap {
-  background-color: #7276ec;
+  background: linear-gradient(135deg, #17365d 0%, #8a702f 100%);
   transition: 1s;
   cursor: pointer;
 }
 .partner-wap:hover {
-  background-color: #b1b3f5;
+  background: linear-gradient(135deg, #8a702f 0%, #75602d 100%);
 }
 .why-us {
-  background: rgb(239,239,253);
-  background: -moz-linear-gradient(0deg, rgba(239,239,253,1) 50%, rgba(255,255,255,1) 50%);
-  background: -webkit-linear-gradient(0deg, rgba(239,239,253,1) 50%, rgba(255,255,255,1) 50%);
-  background: linear-gradient(0deg, rgba(239,239,253,1) 50%, rgba(255,255,255,1) 50%);
-  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#efeffd",endColorstr="#ffffff",GradientType=1);
+  background: rgb(239,243,249);
+  background: -moz-linear-gradient(120deg, rgba(231,238,248,1) 0%, rgba(255,255,255,1) 58%, rgba(246,237,217,1) 100%);
+  background: -webkit-linear-gradient(120deg, rgba(231,238,248,1) 0%, rgba(255,255,255,1) 58%, rgba(246,237,217,1) 100%);
+  background: linear-gradient(120deg, rgba(231,238,248,1) 0%, rgba(255,255,255,1) 58%, rgba(246,237,217,1) 100%);
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#e7eef8",endColorstr="#f6edd9",GradientType=1);
 }
 .team-member-img {
   transition-duration: 0.15s;

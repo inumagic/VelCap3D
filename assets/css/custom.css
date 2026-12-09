@@ -1,8 +1,398 @@
 /*
-Custom CSS for TemplateMo 561 Purple Buzz
-
-https://templatemo.com/tm-561-purple-buzz
-
+Custom CSS for the shared VelCap theme.
 */
 
+:root {
+  --bg-champagne-gold: radial-gradient(circle at 20% 15%, #faf7f0 0%, #f2ede1 45%, #e7dfce 100%);
+  --card-glass-bg: rgba(255, 253, 249, 0.82);
+  --text-cosmic-dark: #0b1528;
+  --text-cosmic-body: #1a2942;
+  --text-cosmic-muted: #4a5b78;
+  --gold-light: #fff0b3;
+  --gold-main: #d4af37;
+  --gold-dark: #9e7316;
+  --bs-primary: #0b1528;
+  --bs-secondary: #9e7316;
+  --bs-light: #faf7f0;
+  --bs-link-color: #0b1528;
+  --bs-link-hover-color: #8c6209;
+}
 
+body {
+  background: var(--bg-champagne-gold);
+  color: var(--text-cosmic-body);
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+}
+
+header,
+#main_nav {
+  background: rgba(255, 253, 249, 0.88);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+h1, h2, h3, .section-title {
+  color: var(--text-cosmic-dark);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.hero {
+  background: var(--bg-champagne-gold);
+}
+
+.hero p,
+.section-head p,
+.muted,
+.card p {
+  color: var(--text-cosmic-muted);
+}
+
+.eyebrow,
+.links a:hover,
+.video-copy a:hover,
+.article-link,
+.card-link {
+  color: var(--gold-dark);
+}
+
+.section-head a,
+.toc-link {
+  color: var(--text-cosmic-dark);
+  text-decoration: none;
+  border-bottom: 1.5px solid rgba(212, 175, 55, 0.6);
+  transition: color 0.3s ease, border-color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.section-head a:hover,
+.toc-link:hover {
+  color: #8c6209;
+  text-shadow: 0 0 12px rgba(255, 224, 130, 0.6);
+  border-bottom-color: var(--gold-main);
+}
+
+main > section:nth-of-type(even) {
+  background: linear-gradient(135deg, rgba(255, 253, 249, 0.88) 0%, rgba(242, 237, 225, 0.82) 52%, rgba(231, 223, 206, 0.68) 100%) !important;
+}
+
+main > section:nth-of-type(odd):not(.hero) {
+  background: linear-gradient(135deg, rgba(231, 239, 250, 0.84) 0%, rgba(255, 253, 249, 0.82) 58%, rgba(212, 175, 55, 0.14) 100%) !important;
+}
+
+.card,
+.industry-card,
+.contact-box,
+.velcap-card {
+  background: var(--card-glass-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  box-shadow: 0 10px 30px rgba(11, 21, 40, 0.06), inset 0 1px 1px rgba(255, 255, 255, 0.9);
+}
+
+.card:nth-child(odd),
+.industry-card:nth-child(odd) {
+  background: linear-gradient(135deg, rgba(231, 239, 250, 0.82) 0%, rgba(255, 253, 249, 0.82) 58%, rgba(212, 175, 55, 0.18) 100%) !important;
+}
+
+.card:nth-child(even),
+.industry-card:nth-child(even) {
+  background: linear-gradient(135deg, rgba(255, 253, 249, 0.88) 0%, rgba(242, 237, 225, 0.82) 54%, rgba(212, 175, 55, 0.22) 100%) !important;
+}
+
+.industry-card {
+  color: var(--text-cosmic-body);
+  text-decoration: none;
+}
+
+.industry-card:hover,
+.industry-card:focus-visible {
+  border-color: var(--gold-main);
+}
+
+.button,
+.btn-shining-gold,
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #fff2c2 !important;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #fce89d 0%, #dfb745 45%, #b5861b 85%, #d9b343 100%) !important;
+  color: var(--text-cosmic-dark) !important;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  box-shadow: 0 4px 18px rgba(212, 175, 55, 0.35), 0 0 24px rgba(255, 232, 145, 0.25), inset 0 2px 3px rgba(255, 255, 255, 0.85);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.button::after,
+.btn-shining-gold::after,
+.btn-primary::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -60%;
+  width: 40%;
+  height: 200%;
+  background: linear-gradient(to right, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.75) 50%, rgba(255, 255, 255, 0) 100%);
+  transform: rotate(25deg);
+  animation: blingShimmer 3.5s infinite;
+  pointer-events: none;
+}
+
+.button:hover,
+.btn-shining-gold:hover,
+.btn-primary:hover,
+.btn-primary:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(212, 175, 55, 0.55), 0 0 36px rgba(255, 240, 179, 0.5), inset 0 2px 4px rgba(255, 255, 255, 0.95);
+}
+
+.btn-secondary,
+.btn-cosmic-navy {
+  border: 1px solid rgba(245, 215, 127, 0.75) !important;
+  background: linear-gradient(135deg, #1a2f5a 0%, #0b1528 60%, #050a14 100%) !important;
+  color: #fce89d !important;
+  font-weight: 600;
+  box-shadow: 0 4px 16px rgba(11, 21, 40, 0.35), 0 0 18px rgba(212, 175, 55, 0.3), inset 0 1px 2px rgba(255, 240, 179, 0.4);
+  transition: box-shadow 0.3s ease, color 0.3s ease;
+}
+
+.btn-secondary:hover,
+.btn-cosmic-navy:hover {
+  color: #fff !important;
+  box-shadow: 0 6px 22px rgba(11, 21, 40, 0.45), 0 0 28px rgba(245, 215, 127, 0.55);
+}
+
+.text-primary { color: var(--text-cosmic-dark) !important; }
+.text-secondary { color: var(--gold-dark) !important; }
+.bg-primary { background: linear-gradient(135deg, #1a2f5a, #0b1528) !important; }
+.bg-secondary { background: linear-gradient(135deg, #d4af37, #9e7316) !important; }
+.border-primary { border-color: var(--text-cosmic-dark) !important; }
+.border-secondary { border-color: rgba(212, 175, 55, 0.65) !important; }
+.btn-outline-primary { color: var(--text-cosmic-dark) !important; border-color: var(--gold-main) !important; }
+.btn-outline-primary:hover { color: #fff !important; background: #0b1528 !important; }
+
+footer {
+  border-top: 4px solid var(--gold-main);
+  background: linear-gradient(135deg, #0b1528, #1a2f5a);
+  color: #fff0b3;
+}
+
+.typo-space-line::after,
+.typo-space-line-center::after { border-bottom-color: var(--gold-main) !important; }
+#index_banner .carousel-control-prev i,
+#index_banner .carousel-control-next i { color: var(--gold-main) !important; }
+#index_banner .carousel-indicators li,
+#index_banner .carousel-indicators.active { background-color: var(--gold-main) !important; }
+
+@keyframes blingShimmer {
+  0% { left: -60%; }
+  30% { left: 130%; }
+  100% { left: 130%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button::after,
+  .btn-shining-gold::after,
+  .btn-primary::after { animation: none; }
+  .button,
+  .btn-shining-gold,
+  .btn-primary { transition: none; }
+}
+
+:root,
+.theme-8 {
+  --page: #FFF8F1;
+  --hero: #C05602;
+  --primary: #F97316;
+  --accent: #FDBA74;
+  --gold: #E8B96E;
+  --card: #FFFFFF;
+  --text: #57351E;
+  --muted: #96785E !important;
+  --glow: rgba(249, 115, 22, .20);
+  --ink: var(--text) !important;
+  --blue: var(--hero) !important;
+  --gold-bright: var(--gold) !important;
+  --pale: var(--page) !important;
+  --line: var(--accent) !important;
+  --bg-champagne-gold: var(--page) !important;
+  --card-glass-bg: var(--card) !important;
+  --text-cosmic-dark: var(--text) !important;
+  --text-cosmic-body: var(--text) !important;
+  --text-cosmic-muted: var(--muted) !important;
+  --gold-light: var(--accent) !important;
+  --gold-main: var(--gold) !important;
+  --gold-dark: var(--hero) !important;
+}
+
+body {
+  background: var(--page) !important;
+  color: var(--text) !important;
+}
+
+header,
+#main_nav {
+  background: var(--card) !important;
+  border-color: var(--accent) !important;
+}
+
+.hero {
+  background:
+    radial-gradient(ellipse at 18% 82%, rgba(255, 248, 241, .56) 0%, transparent 38%),
+    radial-gradient(ellipse at 82% 18%, rgba(253, 186, 116, .78) 0%, transparent 36%),
+    linear-gradient(115deg, var(--hero) 0%, var(--primary) 52%, var(--hero) 100%) !important;
+  color: var(--page) !important;
+  box-shadow: 0 12px 38px var(--glow), inset 0 1px 0 rgba(255, 248, 241, .38);
+}
+
+.hero h1,
+.hero p,
+.hero .eyebrow {
+  color: var(--page) !important;
+}
+
+.hero .button {
+  border-color: var(--gold) !important;
+  background: var(--text) !important;
+  color: var(--card) !important;
+}
+
+.hero .button:hover {
+  background: var(--primary) !important;
+}
+
+.hero p,
+.section-head p,
+.muted,
+.card p,
+.industry-card p,
+.section-intro {
+  color: var(--muted) !important;
+}
+
+.hero p {
+  color: var(--page) !important;
+}
+
+.eyebrow,
+.links a:hover,
+.video-copy a:hover,
+.article-link,
+.card-link {
+  color: var(--hero) !important;
+}
+
+.section-head a,
+.toc-link {
+  color: var(--text) !important;
+  border-bottom-color: var(--gold) !important;
+}
+
+main > section:nth-of-type(even):not(.hero) {
+  background:
+    radial-gradient(ellipse at 90% 15%, rgba(253, 186, 116, .18) 0%, transparent 44%),
+    var(--page) !important;
+}
+
+main > section:nth-of-type(odd):not(.hero):not(.toc) {
+  background:
+    radial-gradient(ellipse at 85% 12%, rgba(253, 186, 116, .5) 0%, transparent 42%),
+    linear-gradient(120deg, var(--hero) 0%, var(--primary) 58%, var(--hero) 100%) !important;
+}
+
+.toc {
+  background:
+    radial-gradient(ellipse at 90% 15%, rgba(253, 186, 116, .18) 0%, transparent 44%),
+    var(--page) !important;
+}
+
+.toc,
+.toc h2,
+.toc h3,
+.toc a {
+  color: var(--text) !important;
+}
+
+main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head,
+main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head h2,
+main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head h3,
+main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head p,
+main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head a,
+main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head .eyebrow {
+  color: var(--page) !important;
+}
+
+.card,
+.industry-card,
+.contact-box,
+.velcap-card {
+  background: var(--card) !important;
+  border-color: var(--accent) !important;
+  box-shadow: 0 8px 26px rgba(249, 115, 22, .12), inset 0 1px 0 rgba(255, 255, 255, .9);
+}
+
+.card:nth-child(even),
+.industry-card:nth-child(even) {
+  background:
+    radial-gradient(ellipse at 85% 8%, rgba(253, 186, 116, .38) 0%, transparent 52%),
+    linear-gradient(125deg, var(--page) 0%, var(--card) 68%, rgba(253, 186, 116, .45) 135%) !important;
+}
+
+.card:nth-child(odd) {
+  background:
+    radial-gradient(ellipse at 85% 8%, rgba(253, 186, 116, .24) 0%, transparent 52%),
+    linear-gradient(125deg, var(--card) 0%, var(--page) 100%) !important;
+}
+
+.industry-card {
+  color: var(--text) !important;
+}
+
+.industry-card:nth-child(odd) {
+  background:
+    radial-gradient(ellipse at 82% 8%, rgba(253, 186, 116, .62) 0%, transparent 52%),
+    linear-gradient(125deg, var(--hero) 0%, var(--primary) 100%) !important;
+  color: var(--page) !important;
+  box-shadow: 0 10px 30px rgba(192, 86, 2, .22), inset 0 1px 0 rgba(255, 248, 241, .3);
+}
+
+.industry-card:nth-child(even) {
+  box-shadow: 0 8px 26px rgba(249, 115, 22, .14), inset 0 1px 0 rgba(255, 255, 255, .95);
+}
+
+.industry-card:hover,
+.industry-card:focus-visible {
+  box-shadow: 0 14px 34px rgba(249, 115, 22, .26), inset 0 1px 0 rgba(255, 255, 255, .9);
+}
+
+.industry-card:nth-child(odd) h3,
+.industry-card:nth-child(odd) p,
+.industry-card:nth-child(odd) .card-link {
+  color: var(--page) !important;
+}
+
+.button,
+.btn-shining-gold,
+.btn-primary {
+  border-color: var(--gold) !important;
+  background: var(--primary) !important;
+  color: var(--card) !important;
+  box-shadow: 0 4px 18px var(--glow) !important;
+}
+
+.button:hover,
+.btn-shining-gold:hover,
+.btn-primary:hover,
+.btn-primary:focus {
+  background: var(--hero) !important;
+  box-shadow: 0 6px 24px var(--glow) !important;
+}
+
+footer {
+  border-top-color: var(--gold) !important;
+  background: var(--hero) !important;
+  color: var(--page) !important;
+}

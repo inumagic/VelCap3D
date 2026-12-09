@@ -256,6 +256,7 @@ body.theme-4 {
   --glow: rgba(183, 142, 90, .22);
   --hero-text: #39332A;
   --primary-text: #39332A;
+  --eyebrow-color: #0F3D3A;
 }
 
 body.theme-5 {
@@ -342,6 +343,7 @@ body {
   --gold-light: var(--accent) !important;
   --gold-main: var(--gold) !important;
   --gold-dark: var(--gold) !important;
+  --eyebrow-color: var(--gold);
 }
 
 body {
@@ -429,7 +431,7 @@ header.topbar .wrap {
 }
 
 .hero .eyebrow {
-  color: var(--gold) !important;
+  color: var(--eyebrow-color) !important;
 }
 
 .hero .button {
@@ -460,7 +462,7 @@ header.topbar .wrap {
 .video-copy a:hover,
 .article-link,
 .card-link {
-  color: var(--gold) !important;
+  color: var(--eyebrow-color) !important;
 }
 
 .section-head a,
@@ -503,7 +505,17 @@ main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head a {
 }
 
 main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head .eyebrow {
-  color: var(--gold) !important;
+  color: var(--eyebrow-color) !important;
+}
+
+body:not(.theme-4) main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head h2,
+body:not(.theme-4) main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head h3 {
+  color: #F8F9FB !important;
+}
+
+#about .section-head h2,
+#about3 .section-head h2 {
+  color: #3e4b45 !important;
 }
 
 .card,
@@ -556,6 +568,10 @@ main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head .eyebrow {
   color: var(--gold) !important;
 }
 
+body.theme-4 .industry-card:nth-child(odd) .card-link {
+  color: #0F3D3A !important;
+}
+
 .button,
 .btn-shining-gold,
 .btn-primary {
@@ -581,4 +597,62 @@ footer {
   border-top-color: var(--gold) !important;
   background: linear-gradient(135deg, var(--hero), var(--primary), var(--hero)) !important;
   color: var(--hero-text) !important;
+}
+
+.hero-home {
+  background:
+    radial-gradient(ellipse at 78% 12%, rgba(83, 211, 190, .34) 0%, transparent 36%),
+    radial-gradient(ellipse at 12% 88%, rgba(49, 171, 153, .3) 0%, transparent 40%),
+    linear-gradient(130deg, #10969A 0%, #087579 48%, #064E59 100%) !important;
+  color: #FFFDF5 !important;
+  box-shadow: 0 12px 38px rgba(2, 67, 70, .28);
+}
+
+.hero-home::before {
+  background:
+    radial-gradient(ellipse at 78% 12%, rgba(153, 241, 216, .3) 0%, transparent 34%),
+    radial-gradient(ellipse at 14% 82%, rgba(71, 204, 175, .2) 0%, transparent 38%);
+}
+
+.hero-home::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: -55% -20%;
+  background:
+    radial-gradient(ellipse at 100% 0%, transparent 44%, rgba(220, 230, 177, .28) 44.1%, transparent 44.35%, transparent 50%, rgba(220, 230, 177, .2) 50.1%, transparent 50.35%, transparent 56%, rgba(220, 230, 177, .14) 56.1%, transparent 56.35%),
+    radial-gradient(ellipse at 0% 100%, transparent 42%, rgba(220, 230, 177, .18) 42.1%, transparent 42.35%, transparent 48%, rgba(220, 230, 177, .12) 48.1%, transparent 48.35%);
+  pointer-events: none;
+}
+
+.hero-home .eyebrow {
+  color: #E8D492 !important;
+  font-size: .95rem;
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-shadow: 0 1px 12px rgba(3, 54, 57, .38);
+}
+
+.hero-home h1 {
+  color: #FFFDF5 !important;
+  font-size: clamp(2.5rem, 6vw, 4.2rem);
+  font-weight: 800;
+  line-height: 1.16;
+  letter-spacing: .02em;
+  text-shadow: 0 3px 20px rgba(2, 48, 52, .35);
+}
+
+.hero-home p {
+  display: inline-block;
+  max-width: 760px;
+  padding: 10px 24px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--hero), var(--primary), var(--hero));
+  color: #0F3D3A !important;
+  font-size: clamp(1.2rem, 2.6vw, 1.65rem);
+  font-weight: 800;
+  letter-spacing: .035em;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, .45);
+  box-shadow: 0 4px 14px var(--glow);
 }

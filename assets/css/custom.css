@@ -202,8 +202,105 @@ footer {
   .btn-primary { transition: none; }
 }
 
-:root,
-.theme-8 {
+body.theme-1 {
+  --page: #F6F8FC;
+  --hero: #0B2E5A;
+  --primary: #1F5FA8;
+  --accent: #5DA9E9;
+  --gold: #D4AF7A;
+  --card: #FFFFFF;
+  --text: #173454;
+  --muted: #60758C;
+  --glow: rgba(93, 169, 233, .25);
+  --hero-text: #FFFFFF;
+  --primary-text: #FFFFFF;
+}
+
+body.theme-2 {
+  --page: #F4FAF8;
+  --hero: #0F3D3A;
+  --primary: #1F6F66;
+  --accent: #39B6A6;
+  --gold: #D9B77A;
+  --card: #FFFFFF;
+  --text: #173E3A;
+  --muted: #66847D;
+  --glow: rgba(57, 182, 166, .23);
+  --hero-text: #FFFFFF;
+  --primary-text: #FFFFFF;
+}
+
+body.theme-3 {
+  --page: #FAF6FF;
+  --hero: #4A1F6D;
+  --primary: #8A4DCC;
+  --accent: #C084FC;
+  --gold: #F7B4D9;
+  --card: #FFFFFF;
+  --text: #35204C;
+  --muted: #81708F;
+  --glow: rgba(192, 132, 252, .25);
+  --hero-text: #FFFFFF;
+  --primary-text: #FFFFFF;
+}
+
+body.theme-4 {
+  --page: #F6F2EA;
+  --hero: #E8DFC9;
+  --primary: #D8C29A;
+  --accent: #B78E5A;
+  --gold: #B78E5A;
+  --card: #FFFFFF;
+  --text: #39332A;
+  --muted: #817563;
+  --glow: rgba(183, 142, 90, .22);
+  --hero-text: #39332A;
+  --primary-text: #39332A;
+}
+
+body.theme-5 {
+  --page: #F8F9FB;
+  --hero: #2E3136;
+  --primary: #4B5563;
+  --accent: #9CA3AF;
+  --gold: #D1D5DB;
+  --card: #FFFFFF;
+  --text: #252C35;
+  --muted: #737D89;
+  --glow: rgba(156, 163, 175, .25);
+  --hero-text: #FFFFFF;
+  --primary-text: #FFFFFF;
+}
+
+body.theme-6 {
+  --page: #F0FBFC;
+  --hero: #036D82;
+  --primary: #0891B2;
+  --accent: #22D3EE;
+  --gold: #A7F3D0;
+  --card: #FFFFFF;
+  --text: #164354;
+  --muted: #668A98;
+  --glow: rgba(34, 211, 238, .23);
+  --hero-text: #FFFFFF;
+  --primary-text: #FFFFFF;
+}
+
+body.theme-7 {
+  --page: #FFF7F7;
+  --hero: #6A0D25;
+  --primary: #A61E4D;
+  --accent: #D85778;
+  --gold: #D9B77A;
+  --card: #FFFFFF;
+  --text: #4D1729;
+  --muted: #96727D;
+  --glow: rgba(216, 87, 120, .22);
+  --hero-text: #FFFFFF;
+  --primary-text: #FFFFFF;
+}
+
+body.theme-8 {
   --page: #FFF8F1;
   --hero: #C05602;
   --primary: #F97316;
@@ -211,10 +308,29 @@ footer {
   --gold: #E8B96E;
   --card: #FFFFFF;
   --text: #57351E;
-  --muted: #96785E !important;
+  --muted: #96785E;
   --glow: rgba(249, 115, 22, .20);
+  --hero-text: #FFF8F1;
+  --primary-text: #57351E;
+}
+
+body.theme-9 {
+  --page: #F6F5FF;
+  --hero: #1E1B4B;
+  --primary: #4F46E5;
+  --accent: #818CF8;
+  --gold: #C084FC;
+  --card: #FFFFFF;
+  --text: #29265A;
+  --muted: #74719C;
+  --glow: rgba(129, 140, 248, .25);
+  --hero-text: #FFFFFF;
+  --primary-text: #FFFFFF;
+}
+
+body {
   --ink: var(--text) !important;
-  --blue: var(--hero) !important;
+  --blue: var(--text) !important;
   --gold-bright: var(--gold) !important;
   --pale: var(--page) !important;
   --line: var(--accent) !important;
@@ -225,12 +341,13 @@ footer {
   --text-cosmic-muted: var(--muted) !important;
   --gold-light: var(--accent) !important;
   --gold-main: var(--gold) !important;
-  --gold-dark: var(--hero) !important;
+  --gold-dark: var(--gold) !important;
 }
 
 body {
   background: var(--page) !important;
   color: var(--text) !important;
+  transition: background .4s ease;
 }
 
 header,
@@ -239,29 +356,90 @@ header,
   border-color: var(--accent) !important;
 }
 
+header.topbar .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.theme-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  color: var(--text);
+  font-size: .9rem;
+}
+
+.theme-swatch {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  border: 2px solid var(--card);
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--hero), var(--primary));
+  box-shadow: 0 2px 8px var(--glow);
+  outline: 1px solid var(--accent);
+  transition: background .4s ease, box-shadow .4s ease;
+}
+
+.theme-switcher select {
+  max-width: 190px;
+  padding: 7px 10px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+}
+
+.theme-switcher select:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
 .hero {
   background:
-    radial-gradient(ellipse at 18% 82%, rgba(255, 248, 241, .56) 0%, transparent 38%),
-    radial-gradient(ellipse at 82% 18%, rgba(253, 186, 116, .78) 0%, transparent 36%),
-    linear-gradient(115deg, var(--hero) 0%, var(--primary) 52%, var(--hero) 100%) !important;
-  color: var(--page) !important;
-  box-shadow: 0 12px 38px var(--glow), inset 0 1px 0 rgba(255, 248, 241, .38);
+    linear-gradient(135deg, var(--hero), var(--primary), var(--hero)) !important;
+  color: var(--hero-text) !important;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  box-shadow: 0 8px 30px var(--glow);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 50%, var(--glow), transparent 70%);
+  pointer-events: none;
+}
+
+.hero > * {
+  position: relative;
+  z-index: 1;
 }
 
 .hero h1,
-.hero p,
+.hero p {
+  color: var(--hero-text) !important;
+}
+
 .hero .eyebrow {
-  color: var(--page) !important;
+  color: var(--gold) !important;
 }
 
 .hero .button {
   border-color: var(--gold) !important;
-  background: var(--text) !important;
-  color: var(--card) !important;
+  background: var(--accent) !important;
+  color: var(--text) !important;
 }
 
 .hero .button:hover {
-  background: var(--primary) !important;
+  background: var(--hero) !important;
 }
 
 .hero p,
@@ -274,7 +452,7 @@ header,
 }
 
 .hero p {
-  color: var(--page) !important;
+  color: var(--hero-text) !important;
 }
 
 .eyebrow,
@@ -282,7 +460,7 @@ header,
 .video-copy a:hover,
 .article-link,
 .card-link {
-  color: var(--hero) !important;
+  color: var(--gold) !important;
 }
 
 .section-head a,
@@ -293,19 +471,19 @@ header,
 
 main > section:nth-of-type(even):not(.hero) {
   background:
-    radial-gradient(ellipse at 90% 15%, rgba(253, 186, 116, .18) 0%, transparent 44%),
+    radial-gradient(ellipse at 90% 15%, var(--glow) 0%, transparent 44%),
     var(--page) !important;
 }
 
 main > section:nth-of-type(odd):not(.hero):not(.toc) {
   background:
-    radial-gradient(ellipse at 85% 12%, rgba(253, 186, 116, .5) 0%, transparent 42%),
-    linear-gradient(120deg, var(--hero) 0%, var(--primary) 58%, var(--hero) 100%) !important;
+    radial-gradient(ellipse at 85% 12%, var(--glow) 0%, transparent 42%),
+    linear-gradient(135deg, var(--hero), var(--primary), var(--hero)) !important;
 }
 
 .toc {
   background:
-    radial-gradient(ellipse at 90% 15%, rgba(253, 186, 116, .18) 0%, transparent 44%),
+    radial-gradient(ellipse at 90% 15%, var(--glow) 0%, transparent 44%),
     var(--page) !important;
 }
 
@@ -320,9 +498,12 @@ main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head,
 main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head h2,
 main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head h3,
 main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head p,
-main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head a,
+main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head a {
+  color: var(--hero-text) !important;
+}
+
 main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head .eyebrow {
-  color: var(--page) !important;
+  color: var(--gold) !important;
 }
 
 .card,
@@ -330,48 +511,49 @@ main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head .eyebrow {
 .contact-box,
 .velcap-card {
   background: var(--card) !important;
-  border-color: var(--accent) !important;
-  box-shadow: 0 8px 26px rgba(249, 115, 22, .12), inset 0 1px 0 rgba(255, 255, 255, .9);
+  border-color: var(--glow) !important;
+  box-shadow: 0 6px 18px var(--glow), inset 0 1px 0 rgba(255, 255, 255, .9);
 }
 
 .card:nth-child(even),
 .industry-card:nth-child(even) {
   background:
-    radial-gradient(ellipse at 85% 8%, rgba(253, 186, 116, .38) 0%, transparent 52%),
-    linear-gradient(125deg, var(--page) 0%, var(--card) 68%, rgba(253, 186, 116, .45) 135%) !important;
+    linear-gradient(135deg, var(--card), var(--page), var(--card)) !important;
 }
 
 .card:nth-child(odd) {
   background:
-    radial-gradient(ellipse at 85% 8%, rgba(253, 186, 116, .24) 0%, transparent 52%),
-    linear-gradient(125deg, var(--card) 0%, var(--page) 100%) !important;
+    linear-gradient(135deg, var(--card), var(--page), var(--card)) !important;
 }
 
 .industry-card {
   color: var(--text) !important;
+  border: 1px solid var(--glow) !important;
+  border-radius: 16px;
+  transition: all .3s ease;
 }
 
 .industry-card:nth-child(odd) {
   background:
-    radial-gradient(ellipse at 82% 8%, rgba(253, 186, 116, .62) 0%, transparent 52%),
-    linear-gradient(125deg, var(--hero) 0%, var(--primary) 100%) !important;
-  color: var(--page) !important;
-  box-shadow: 0 10px 30px rgba(192, 86, 2, .22), inset 0 1px 0 rgba(255, 248, 241, .3);
+    linear-gradient(135deg, var(--hero), var(--primary), var(--hero)) !important;
+  color: var(--hero-text) !important;
 }
 
-.industry-card:nth-child(even) {
-  box-shadow: 0 8px 26px rgba(249, 115, 22, .14), inset 0 1px 0 rgba(255, 255, 255, .95);
+.industry-card:nth-child(odd) h3,
+.industry-card:nth-child(odd) p {
+  color: var(--hero-text) !important;
 }
 
 .industry-card:hover,
 .industry-card:focus-visible {
-  box-shadow: 0 14px 34px rgba(249, 115, 22, .26), inset 0 1px 0 rgba(255, 255, 255, .9);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px var(--glow);
+  border-color: var(--accent) !important;
 }
 
-.industry-card:nth-child(odd) h3,
-.industry-card:nth-child(odd) p,
-.industry-card:nth-child(odd) .card-link {
-  color: var(--page) !important;
+.industry-card a,
+.industry-card .card-link {
+  color: var(--gold) !important;
 }
 
 .button,
@@ -379,7 +561,7 @@ main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head .eyebrow {
 .btn-primary {
   border-color: var(--gold) !important;
   background: var(--primary) !important;
-  color: var(--card) !important;
+  color: var(--text) !important;
   box-shadow: 0 4px 18px var(--glow) !important;
 }
 
@@ -387,12 +569,16 @@ main > section:nth-of-type(odd):not(.hero):not(.toc) .section-head .eyebrow {
 .btn-shining-gold:hover,
 .btn-primary:hover,
 .btn-primary:focus {
-  background: var(--hero) !important;
+  background: var(--accent) !important;
   box-shadow: 0 6px 24px var(--glow) !important;
+}
+
+.section-divider {
+  background: linear-gradient(90deg, transparent, var(--gold), var(--accent), transparent);
 }
 
 footer {
   border-top-color: var(--gold) !important;
-  background: var(--hero) !important;
-  color: var(--page) !important;
+  background: linear-gradient(135deg, var(--hero), var(--primary), var(--hero)) !important;
+  color: var(--hero-text) !important;
 }
